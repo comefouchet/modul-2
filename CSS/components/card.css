@@ -1,0 +1,33 @@
+.cards { display: flex; flex-wrap: wrap; margin-bottom: 60px; }
+
+.card {
+  flex-basis: 300px;
+  flex-grow: 1;
+  margin: 10px;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.card:hover { transform: translateY(-5px); }
+
+.card img { width: 100%; height: 180px; object-fit: cover; }
+
+.card-content { padding: 18px; }
+
+.card-content h3 { font-size: 1.3em; margin-bottom: 6px; }
+
+.card-content p { font-size: 0.88em; color: #666; margin-bottom: 15px; line-height: 1.5; }
+/* COLLECTION CARDS - titre souligné comme sur le site Burton */
+.card-content h3 a {
+  color: #1a1a1a;
+  text-decoration: underline;
+  font-size: 1em;
+  letter-spacing: 1px;
+}
+
+.card-content h3 a:hover {
+  color: #e8600a;
+}

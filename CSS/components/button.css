@@ -1,0 +1,15 @@
+.btn-primary {
+  display: inline-block;
+  background-color: #e8600a;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 4px;
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-size: 0.85em;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover { background-color: #ff7a1f; }
